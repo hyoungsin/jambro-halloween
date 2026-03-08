@@ -1,9 +1,14 @@
-# Flutter/Dart
+# Flutter/Dart build (keep build/web for Vercel)
 .dart_tool/
 .flutter-plugins
 .flutter-plugins-dependencies
 .packages
-build/
+build/app/
+build/ios/
+build/linux/
+build/macos/
+build/windows/
+build/.cxx/
 *.iml
 
 # Android
@@ -26,5 +31,5 @@ ios/.symlinks/
 # macOS
 .DS_Store
 
-# Web
-web/
+# Web (build output is included for Vercel deployment)
+# web/
